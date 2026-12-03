@@ -24,8 +24,6 @@ Versi saat ini: **0.3.1** · Android 8.0 (API 26) ke atas · Bahasa Indonesia da
 | --- | --- |
 | [`android/`](android/) | Source code aplikasi (Kotlin, Jetpack Compose, Room). Detail arsitektur ada di [android/README.md](android/README.md). |
 | [`docs/`](docs/) | [Panduan Pemakaian Tugasku](docs/Panduan%20Pemakaian%20Tugasku.pdf) (PDF) untuk pengguna. |
-| [`reports/`](reports/) | Laporan riset fitur aplikasi task manager Android. |
-| [`research_notes/`](research_notes/) | Catatan riset pendukung: fitur ClickUp/Asana, aplikasi lain, tren 2025–2026, implementasi offline di Android. |
 
 ## Build
 
